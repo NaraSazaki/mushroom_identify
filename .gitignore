@@ -1,0 +1,9 @@
+# Python environments and generated caches
+mushroom_yolo/.tflite-env/
+mushroom_yolo/__pycache__/
+mushroom_yolo/**/*.py[cod]
+mushroom_yolo/**/*.cache
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db

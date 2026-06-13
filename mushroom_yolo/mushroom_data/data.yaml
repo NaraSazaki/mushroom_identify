@@ -1,0 +1,14 @@
+path: mushroom_data
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['edible', 'poisonous']
+
+roboflow:
+  workspace: shollow
+  project: mushroom-e8f6k-m3chs
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/shollow/mushroom-e8f6k-m3chs/dataset/1

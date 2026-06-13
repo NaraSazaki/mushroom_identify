@@ -1,0 +1,8 @@
+path: D:\android project\mushroom\mushroom_yolo\test_results\evaluation_dataset
+train: images
+val: images
+test: images
+nc: 2
+names:
+- edible
+- poisonous

@@ -1,0 +1,58 @@
+{
+  "tested_at": "2026-06-13T17:07:38+08:00",
+  "conditions": {
+    "task": "object detection",
+    "image_size": 512,
+    "batch": 1,
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.7,
+    "hardware": {
+      "os": "Windows-11-10.0.26200-SP0",
+      "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+      "python": "3.13.9",
+      "torch": "2.12.0+cu126",
+      "ultralytics": "8.4.51",
+      "opencv": "4.12.0",
+      "device_argument": "0",
+      "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+    }
+  },
+  "dataset": {
+    "original_test_images": 78,
+    "selected_images": 50,
+    "added_from_validation": 0,
+    "missing_labels": [],
+    "seed": 42
+  },
+  "results": [
+    {
+      "model": "D:\\android project\\mushroom\\mushroom_yolo\\runs\\detect\\mush\\yolov11n\\weights\\best.pt",
+      "format": "pt",
+      "size_mb": 5.224451065063477,
+      "precision": 0.810549132888581,
+      "recall": 0.6652206331964299,
+      "f1_score": 0.7307291690184945,
+      "map50": 0.6353263935886685,
+      "map50_95": 0.3418345944869434,
+      "validation_speed_ms": {
+        "preprocess": 0.8417699998972239,
+        "inference": 30.053206000011414,
+        "loss": 0.010104000139108393,
+        "postprocess": 2.9161959999692044
+      },
+      "fps_end_to_end": 24.915412175738137,
+      "latency_mean_ms": 40.135799999879964,
+      "latency_median_ms": 38.8052999996944,
+      "latency_p95_ms": 55.86349999975937,
+      "latency_min_ms": 24.644099999932223,
+      "latency_max_ms": 64.32160000076692,
+      "realtime_30_fps": false
+    },
+    {
+      "model": "D:\\android project\\mushroom\\mushroom_identify\\app\\src\\main\\assets\\mushroom.tflite",
+      "format": "tflite",
+      "size_mb": 5.078765869140625,
+      "error": "桌機環境未安裝 TensorFlow，無法載入 TFLite；Android 端速度需另以實機量測。"
+    }
+  ]
+}
