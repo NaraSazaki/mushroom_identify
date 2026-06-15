@@ -7,3 +7,12 @@ mushroom_yolo/**/*.cache
 # Local editor and operating-system files
 .DS_Store
 Thumbs.db
+
+# Android Studio and Gradle generated files
+.gradle/
+.idea/
+build/
+**/build/
+captures/
+*.iml
+local.properties

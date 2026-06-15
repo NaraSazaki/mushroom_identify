@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">蘑菇毒性辨識</string>
+    <string name="choose_mode">選擇辨識方式</string>
+    <string name="camera_mode">即時相機辨識</string>
+    <string name="image_mode">從檔案選取圖片</string>
+    <string name="back_to_menu">返回選單</string>
+    <string name="select_another">選擇其他圖片</string>
+    <string name="waiting">等待辨識…</string>
+    <string name="no_detection">未偵測到蘑菇</string>
+    <string name="model_missing">找不到 mushroom.tflite，請先執行訓練與匯出腳本。</string>
+</resources>
