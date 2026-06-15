@@ -57,7 +57,7 @@
 
    ```bash
    git clone https://github.com/NaraSazaki/mushroom_identify.git
-   cd mushroom_identify
+   cd mushroom_identify/mushroom_identify
    ```
 
 2. 將訓練並匯出的模型命名為 `mushroom.tflite`，放到：
@@ -180,13 +180,15 @@ Demo 影片：[請替換為 YouTube 或 Google Drive 影片連結](https://www.y
 
 ```text
 mushroom_identify/
-├── app/
-│   ├── src/main/assets/          # TensorFlow Lite 模型
-│   ├── src/main/java/            # Android Java 程式碼
-│   └── src/main/res/             # 介面、圖片與字串資源
-├── gradle/                       # Gradle Wrapper 設定
-├── build.gradle
-├── settings.gradle
+├── mushroom_identify/            # Android App 專案
+│   ├── app/
+│   │   ├── src/main/assets/      # TensorFlow Lite 模型
+│   │   ├── src/main/java/        # Android Java 程式碼
+│   │   └── src/main/res/         # 介面、圖片與字串資源
+│   ├── gradle/                   # Gradle Wrapper 設定
+│   ├── build.gradle
+│   └── settings.gradle
+├── mushroom_yolo/                # YOLO 訓練、資料集與測試成果
 └── README.md
 ```
 
