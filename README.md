@@ -34,7 +34,7 @@
 | 開發工具 | Android Studio |
 | 開發語言 | Java 11 |
 | Minimum SDK | API 24 |
-| Compile / Target SDK | API 35 |
+| Compile / Target SDK | API 37 |
 | 相機框架 | CameraX 1.3.2 |
 | 推論框架 | TensorFlow Lite 2.17.0 |
 | 推論加速 | CPU / XNNPACK，2 至 4 threads |
@@ -149,7 +149,6 @@ python Yolo_train.py --export-only --weights "runs/detect/mush/yolov11n/weights/
 | Precision | 0.6463 |
 | Recall | 0.6018 |
 | mAP50 | 0.6180 |
-| mAP50-95 | 0.3373 |
 
 第 120 個 epoch 的最終驗證結果：
 
@@ -158,13 +157,12 @@ python Yolo_train.py --export-only --weights "runs/detect/mush/yolov11n/weights/
 | Precision | 0.6477 |
 | Recall | 0.5939 |
 | mAP50 | 0.6064 |
-| mAP50-95 | 0.3284 |
 
 > 上述結果來自 Validation set。後續可增加不同環境、光線與拍攝角度的資料，並使用獨立 Test set 進行完整評估，以提升模型的泛化能力與安全性。
 
 ## 9. Demo 影片
 
-Demo 影片：[請替換為 YouTube 或 Google Drive 影片連結](https://www.youtube.com/)
+Demo 影片：https://www.youtube.com/watch?v=4oYfuWCVGLg
 
 <!-- 也可以將預覽圖放入 docs/demo-thumbnail.jpg，再使用下方格式：
 [![Demo Video](docs/demo-thumbnail.jpg)](YOUR_DEMO_VIDEO_URL)
@@ -174,7 +172,8 @@ Demo 影片：[請替換為 YouTube 或 Google Drive 影片連結](https://www.y
 
 | 姓名 | 負責項目 |
 | --- | --- |
-| `<請填寫姓名>` | 資料蒐集、模型訓練、Android App 開發 |
+| `簡弘翊` | 資料蒐集、模型訓練、Android App 開發 |
+| `劉人瑋` | 數據整理、報告設計 |
 
 ## 專案結構
 
@@ -191,10 +190,3 @@ mushroom_identify/
 ├── mushroom_yolo/                # YOLO 訓練、資料集與測試成果
 └── README.md
 ```
-
-## 致謝
-
-- [Roboflow](https://roboflow.com/)：資料集管理、標註與匯出
-- [Ultralytics YOLO](https://github.com/ultralytics/ultralytics)：模型訓練與匯出
-- [TensorFlow Lite](https://www.tensorflow.org/lite)：Android 裝置端推論
-- [Android CameraX](https://developer.android.com/media/camera/camerax)：相機預覽與影像分析
