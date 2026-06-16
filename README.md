@@ -1,13 +1,15 @@
 # Mushroom Identify - Android 蘑菇毒性辨識
 
-本專題將蘑菇影像辨識模型部署至 Android 手機，使用者不需要先知道蘑菇的學名，只要透過手機相機或選取相簿圖片，即可辨識畫面中的蘑菇並顯示「可食用（edible）」或「有毒（poisonous）」及模型信心分數。
+將蘑菇影像辨識模型部署至 Android 手機，使用者不需要知道蘑菇的學名或長相，只要透過手機相機或選取相簿圖片，即可辨識畫面中的蘑菇並顯示「可食用（edible）」或「有毒（poisonous）」及模型信心分數，讓使用者能夠減少誤觸蘑菇的風險。
 
 > [!WARNING]
 > 本專案僅供研究、教學與技術展示，辨識結果可能受到光線、拍攝角度、影像品質及資料集範圍影響。請勿僅依賴本 App 判斷野生蘑菇是否可以食用；誤食野生蘑菇可能造成嚴重中毒或死亡。如有疑問，請諮詢專業真菌學家或相關單位。
 
-## 1. 專題簡介
+## 1. 專案簡介
 
-野外蘑菇種類繁多，一般使用者往往難以透過學名或外觀判斷其毒性。本專題以 YOLO11n 訓練蘑菇物件偵測模型，再將模型轉換成 TensorFlow Lite 格式部署至 Android 裝置，讓模型能直接在手機端離線執行。
+野外蘑菇種類繁多，且還有許多相似的蘑菇有的有毒有的沒毒，一般使用者往往難以透過學名或外觀判斷其毒性。
+
+故本專案以 YOLO11n 訓練蘑菇物件偵測模型，再將模型轉換成 TensorFlow Lite 格式部署至 Android 裝置，讓模型能直接在手機端離線執行，讓使用者能隨時調用程式來對蘑菇是否有毒進行判斷。
 
 主要功能：
 
@@ -43,7 +45,7 @@
 
 | 項目 | 規格 |
 | --- | --- |
-| 語言 | Python 3.10 或 3.11（建議） |
+| 語言 | Python 3.11 |
 | 訓練框架 | Ultralytics YOLO |
 | 基礎模型 | YOLO11n |
 | 輸入尺寸 | 512 x 512 |
@@ -108,13 +110,6 @@ app/build/outputs/apk/debug/app-debug.apk
 - `edible`：可食用蘑菇
 - `poisonous`：有毒蘑菇
 
-Roboflow 專案資訊：
-
-- Workspace：`shollow`
-- Project：`mushroom-e8f6k-m3chs`
-- Version：1
-- License：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
 ## 7. 模型或演算法說明
 
 本專案採用 YOLO11n 物件偵測模型，同時預測蘑菇的位置及毒性類別。訓練完成後，將最佳權重轉換成 FP16 TensorFlow Lite 模型供 Android App 使用。
@@ -164,9 +159,6 @@ python Yolo_train.py --export-only --weights "runs/detect/mush/yolov11n/weights/
 
 Demo 影片：https://www.youtube.com/watch?v=4oYfuWCVGLg
 
-<!-- 也可以將預覽圖放入 docs/demo-thumbnail.jpg，再使用下方格式：
-[![Demo Video](docs/demo-thumbnail.jpg)](YOUR_DEMO_VIDEO_URL)
--->
 
 ## 10. Team Members
 
@@ -175,7 +167,7 @@ Demo 影片：https://www.youtube.com/watch?v=4oYfuWCVGLg
 | `簡弘翊` | 資料蒐集、模型訓練、Android App 開發 |
 | `劉人瑋` | 數據整理、報告設計 |
 
-## 專案結構
+## 11. 專案結構
 
 ```text
 mushroom_identify/
